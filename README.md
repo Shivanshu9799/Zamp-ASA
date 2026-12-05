@@ -5,7 +5,7 @@ A working invoice-processing agent for accounts payable. Drop in a vendor invoic
 > **AI reads and explains. Code decides.**
 > A language model turns messy PDFs into structured fields and, afterwards, words the explanation. Every validation, calculation, match, tolerance and the final decision is plain, deterministic Python with rule IDs. The model never decides and never does money arithmetic. *Approve* is a **recommendation to post for payment** — the system never releases money.
 
-![stages](https://img.shields.io/badge/stages-8-4338ca) ![rules](https://img.shields.io/badge/rules-16-4338ca) ![tests](https://img.shields.io/badge/pytest-69_passing-10b981)
+![stages](https://img.shields.io/badge/stages-8-4338ca) ![rules](https://img.shields.io/badge/rules-16-4338ca) ![tests](https://img.shields.io/badge/pytest-172_passing-10b981)
 
 ---
 
@@ -134,7 +134,7 @@ GET  /api/master/{vendors|pos|grns}   GET /api/samples   GET /api/config   POST 
 ## Tests
 
 ```bash
-cd backend && pytest -q        # 69 tests, offline, deterministic (LLM_MODE=cached, no network)
+cd backend && pytest -q        # 172 tests, offline, deterministic (LLM_MODE=cached, no network)
 python scripts_run_samples.py  # runs all 8 scenarios in demo order and prints decision vs expectation
 ```
 One test per scenario (decision **and** the rule IDs that fired), plus unit tests for invoice-number normalisation, fuzzy duplicates, PO-inference scoring, GST validation, Decimal rounding, the precedence engine (synthetic checks, no PDFs) and a guard-rail that every number in an explanation or draft email traces back to a check result.

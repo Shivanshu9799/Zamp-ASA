@@ -20,6 +20,11 @@ def decide(checks: list[CheckResult]) -> Decision:
     fails_sorted = sorted(fails, key=lambda c: (_ORDER.get(c.severity, 3)))
     rejects = [c for c in fails if c.severity == "reject"]
     security = [c for c in fails if c.severity == "security"]
+    if not any(c.status != "skipped" for c in checks):
+        # fail closed: nothing was actually evaluated (e.g. every stage was skipped) is never an approval
+        return Decision(decision="PENDING", security_hold=False,
+                        primary_reason="No checks were evaluated, so the invoice needs a person to review it.",
+                        fired_rules=[], warning_rules=[], passed_rules=[])
     if rejects:
         verdict, security_hold = "REJECT", False
     elif security:

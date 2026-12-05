@@ -59,6 +59,10 @@ def check_math(ex: ExtractedInvoice) -> CheckResult:
             if abs(expected - l.amount) > TOL:
                 issues.append(f"line {i} ({l.description}): {l.quantity} × {fmt_inr(l.unit_price)} = "
                               f"{fmt_inr(expected)}, but the invoice shows {fmt_inr(l.amount)}")
+        if (l.quantity is not None and l.quantity < 0) or (l.unit_price is not None and l.unit_price < 0):
+            # (a negative *amount* alone can be a legitimate discount line; a negative quantity/price never is)
+            issues.append(f"line {i} ({l.description}) has a negative quantity or price, which looks like a "
+                          "credit/return and is not supported")
         if l.amount is None:
             all_amounts = False
         else:
