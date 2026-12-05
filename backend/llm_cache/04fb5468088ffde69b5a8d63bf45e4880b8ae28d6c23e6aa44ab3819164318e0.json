@@ -1,0 +1,77 @@
+{
+  "sha256": "04fb5468088ffde69b5a8d63bf45e4880b8ae28d6c23e6aa44ab3819164318e0",
+  "source": "llm",
+  "model": "gemini-3.5-flash-lite",
+  "file": "10_unknownvendor_quickfix_118.pdf",
+  "created_at": "2026-12-05T00:46:29.598273Z",
+  "extraction": {
+    "vendor_name": "Quick Fix Traders",
+    "vendor_gstin": "27AAUFQ0001A1Z0",
+    "vendor_address": "Shop 9, Dadar Market, Mumbai - 400014, Maharashtra",
+    "vendor_bank": {
+      "bank_name": "Yes Bank",
+      "account_number": "003461900012345",
+      "ifsc": "YESB0000034"
+    },
+    "bill_to_name": "Meridian Foods Pvt. Ltd.",
+    "invoice_number": "QFT/118",
+    "invoice_date": "2026-11-25",
+    "due_date": "2026-12-10",
+    "payment_terms": "Net 15 days",
+    "po_number": null,
+    "po_reference_text": null,
+    "currency": "INR",
+    "line_items": [
+      {
+        "description": "Ergonomic office chair, mesh back\nAs discussed on phone with your purchase team",
+        "sku": null,
+        "hsn": "9401",
+        "quantity": "12",
+        "uom": "NOS",
+        "unit_price": "4,100.00",
+        "amount": "49,200.00",
+        "tax_rate": "18"
+      }
+    ],
+    "subtotal": "49,200.00",
+    "tax_lines": [
+      {
+        "type": "CGST",
+        "rate": "9",
+        "amount": "4,428.00"
+      },
+      {
+        "type": "SGST",
+        "rate": "9",
+        "amount": "4,428.00"
+      }
+    ],
+    "tax_total": "8,856.00",
+    "other_charges": null,
+    "total": "58,056.00",
+    "prices_tax_inclusive": false,
+    "field_confidence": {
+      "vendor_name": 1.0,
+      "vendor_gstin": 1.0,
+      "vendor_address": 1.0,
+      "vendor_bank": 1.0,
+      "bill_to_name": 1.0,
+      "invoice_number": 1.0,
+      "invoice_date": 1.0,
+      "due_date": 1.0,
+      "payment_terms": 1.0,
+      "po_number": 1.0,
+      "po_reference_text": 1.0,
+      "currency": 1.0,
+      "line_items": 1.0,
+      "subtotal": 1.0,
+      "tax_lines": 1.0,
+      "tax_total": 1.0,
+      "other_charges": 1.0,
+      "total": 1.0,
+      "prices_tax_inclusive": 1.0,
+      "notes": 1.0
+    },
+    "notes": null
+  }
+}

@@ -14,7 +14,10 @@ from app.pipeline import runner  # noqa: E402
 
 EXPECTED_ORDER = ["01_happy_sgi_0418.pdf", "02_happy_nimbus_0091.pdf", "03a_split_apex_1101.pdf",
                   "03b_split_apex_1102.pdf", "03c_split_apex_1103.pdf", "04_implied_po_kaveri_2231.pdf",
-                  "05_dup_sgi_0418_scan.pdf", "06_bankchange_orbit_7782.pdf"]
+                  "05_dup_sgi_0418_scan.pdf", "06_bankchange_orbit_7782.pdf",
+                  # the 'Extra' set: independent of everything above, any order works
+                  "07_multislab_sahyadri_0614.pdf", "08_pricehike_deccan_1187.pdf", "09_mathserror_lotus_047.pdf",
+                  "10_unknownvendor_quickfix_118.pdf", "11_wrongbuyer_himalaya_2290.pdf", "12_scanned_sahyadri_0631.pdf"]
 
 
 def run_sample(db, name):

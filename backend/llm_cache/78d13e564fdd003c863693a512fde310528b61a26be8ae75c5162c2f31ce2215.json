@@ -1,0 +1,77 @@
+{
+  "sha256": "78d13e564fdd003c863693a512fde310528b61a26be8ae75c5162c2f31ce2215",
+  "source": "llm",
+  "model": "gemini-3.5-flash-lite",
+  "file": "12_scanned_sahyadri_0631.pdf",
+  "created_at": "2026-12-05T00:46:50.397318Z",
+  "extraction": {
+    "vendor_name": "Sahyadri Office Supplies LLP",
+    "vendor_gstin": "27AAHFS4410B1Z3",
+    "vendor_address": "Shop 4, Laxmi Road, Pune - 411030, Maharashtra",
+    "vendor_bank": {
+      "bank_name": "Bank of Baroda",
+      "account_number": "29810100012345",
+      "ifsc": "BARB0KOTHRU"
+    },
+    "bill_to_name": "Meridian Foods Pvt. Ltd.",
+    "invoice_number": "SAH/2026/0631",
+    "invoice_date": "2026-11-24",
+    "due_date": "2026-12-24",
+    "payment_terms": "Net 30 days",
+    "po_number": "PO-2026-1105",
+    "po_reference_text": null,
+    "currency": "INR",
+    "line_items": [
+      {
+        "description": "Whiteboard marker, black",
+        "sku": null,
+        "hsn": "9608",
+        "quantity": "300",
+        "uom": "NOS",
+        "unit_price": "28.00",
+        "amount": "8,400.00",
+        "tax_rate": "18"
+      }
+    ],
+    "subtotal": "8,400.00",
+    "tax_lines": [
+      {
+        "type": "CGST",
+        "rate": "9",
+        "amount": "756.00"
+      },
+      {
+        "type": "SGST",
+        "rate": "9",
+        "amount": "756.00"
+      }
+    ],
+    "tax_total": "1,512.00",
+    "other_charges": null,
+    "total": "9,912.00",
+    "prices_tax_inclusive": false,
+    "field_confidence": {
+      "vendor_name": 1.0,
+      "vendor_gstin": 1.0,
+      "vendor_address": 1.0,
+      "vendor_bank": 1.0,
+      "bill_to_name": 1.0,
+      "invoice_number": 1.0,
+      "invoice_date": 1.0,
+      "due_date": 1.0,
+      "payment_terms": 1.0,
+      "po_number": 1.0,
+      "po_reference_text": 1.0,
+      "currency": 1.0,
+      "line_items": 1.0,
+      "subtotal": 1.0,
+      "tax_lines": 1.0,
+      "tax_total": 1.0,
+      "other_charges": 1.0,
+      "total": 1.0,
+      "prices_tax_inclusive": 1.0,
+      "notes": 1.0
+    },
+    "notes": null
+  }
+}

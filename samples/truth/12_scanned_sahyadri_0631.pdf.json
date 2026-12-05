@@ -1,0 +1,61 @@
+{
+  "vendor_name": "Sahyadri Office Supplies LLP",
+  "vendor_gstin": "27AAHFS4410B1Z3",
+  "vendor_address": "Shop 4, Laxmi Road, Pune - 411030, Maharashtra",
+  "vendor_bank": {
+    "bank_name": "Bank of Baroda",
+    "account_number": "29810100012345",
+    "ifsc": "BARB0KOTHRU"
+  },
+  "bill_to_name": "Meridian Foods Pvt. Ltd.",
+  "invoice_number": "SAH/2026/0631",
+  "invoice_date": "2026-11-24",
+  "due_date": "2026-12-24",
+  "payment_terms": "Net 30 days",
+  "po_number": "PO-2026-1105",
+  "po_reference_text": null,
+  "currency": "INR",
+  "line_items": [
+    {
+      "description": "Whiteboard marker, black",
+      "sku": null,
+      "hsn": "9608",
+      "quantity": "300",
+      "uom": "NOS",
+      "unit_price": "28.00",
+      "amount": "8400.00",
+      "tax_rate": "18"
+    }
+  ],
+  "subtotal": "8400.00",
+  "tax_lines": [
+    {
+      "type": "CGST",
+      "rate": "9",
+      "amount": "756.00"
+    },
+    {
+      "type": "SGST",
+      "rate": "9",
+      "amount": "756.00"
+    }
+  ],
+  "tax_total": "1512.00",
+  "other_charges": "0.00",
+  "total": "9912.00",
+  "prices_tax_inclusive": false,
+  "field_confidence": {
+    "vendor_name": 0.99,
+    "vendor_gstin": 0.99,
+    "invoice_number": 0.99,
+    "invoice_date": 0.99,
+    "due_date": 0.99,
+    "po_number": 0.99,
+    "subtotal": 0.99,
+    "tax_total": 0.99,
+    "total": 0.99,
+    "line_items": 0.99,
+    "vendor_bank": 0.99
+  },
+  "notes": "Delivered against GRN dated 20-Nov-2026"
+}

@@ -9,3 +9,8 @@ PO-2026-1009,V005,service,2026-10-25,INR,36000.00,Decoy: same amount as PO-2026-
 PO-2026-0905,V001,goods,2026-09-05,INR,12000.00,Historical PO (September) used by seeded history
 PO-2026-0911,V002,service,2026-08-28,INR,78500.00,Historical PO (September) used by seeded history
 PO-2026-0918,V004,goods,2026-09-18,INR,34500.00,Historical PO (September) used by seeded history
+PO-2026-1101,V006,goods,2026-10-20,INR,111000.00,
+PO-2026-1102,V007,goods,2026-10-25,INR,50000.00,
+PO-2026-1103,V008,service,2026-10-30,INR,42000.00,
+PO-2026-1104,V009,goods,2026-10-28,INR,47500.00,
+PO-2026-1105,V006,goods,2026-11-02,INR,8400.00,

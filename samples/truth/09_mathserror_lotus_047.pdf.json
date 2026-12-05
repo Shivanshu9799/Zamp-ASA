@@ -1,0 +1,61 @@
+{
+  "vendor_name": "Lotus Facility Services",
+  "vendor_gstin": "27AABFL5566G1Z2",
+  "vendor_address": "202, Orchid Plaza, Thane West, Thane - 400601, Maharashtra",
+  "vendor_bank": {
+    "bank_name": "Axis Bank",
+    "account_number": "917010055667788",
+    "ifsc": "UTIB0000789"
+  },
+  "bill_to_name": "Meridian Foods Pvt. Ltd.",
+  "invoice_number": "LFS-2611-047",
+  "invoice_date": "2026-11-30",
+  "due_date": "2026-12-30",
+  "payment_terms": "Net 30 days",
+  "po_number": "PO-2026-1103",
+  "po_reference_text": null,
+  "currency": "INR",
+  "line_items": [
+    {
+      "description": "Housekeeping & facility services – Nov 2026",
+      "sku": null,
+      "hsn": "9987",
+      "quantity": "1",
+      "uom": "MONTH",
+      "unit_price": "42000.00",
+      "amount": "42000.00",
+      "tax_rate": "18"
+    }
+  ],
+  "subtotal": "42000.00",
+  "tax_lines": [
+    {
+      "type": "CGST",
+      "rate": "9",
+      "amount": "3780.00"
+    },
+    {
+      "type": "SGST",
+      "rate": "9",
+      "amount": "3780.00"
+    }
+  ],
+  "tax_total": "7560.00",
+  "other_charges": "0.00",
+  "total": "49780.00",
+  "prices_tax_inclusive": false,
+  "field_confidence": {
+    "vendor_name": 0.99,
+    "vendor_gstin": 0.99,
+    "invoice_number": 0.99,
+    "invoice_date": 0.99,
+    "due_date": 0.99,
+    "po_number": 0.99,
+    "subtotal": 0.99,
+    "tax_total": 0.99,
+    "total": 0.99,
+    "line_items": 0.99,
+    "vendor_bank": 0.99
+  },
+  "notes": "Service period 01-Nov-2026 to 30-Nov-2026"
+}

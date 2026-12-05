@@ -1,0 +1,56 @@
+{
+  "vendor_name": "Himalaya Print & Pack Pvt. Ltd.",
+  "vendor_gstin": "07AACCH3344K1Z8",
+  "vendor_address": "Plot 21, Okhla Industrial Area Phase II, New Delhi - 110020",
+  "vendor_bank": {
+    "bank_name": "Punjab National Bank",
+    "account_number": "0381002100045678",
+    "ifsc": "PUNB0038100"
+  },
+  "bill_to_name": "Sunrise Beverages Pvt. Ltd.",
+  "invoice_number": "HPP/26/2290",
+  "invoice_date": "2026-11-22",
+  "due_date": "2026-12-22",
+  "payment_terms": "Net 30 days",
+  "po_number": "PO-2026-1104",
+  "po_reference_text": null,
+  "currency": "INR",
+  "line_items": [
+    {
+      "description": "Printed mono carton 120x80x60 mm",
+      "sku": null,
+      "hsn": "4819",
+      "quantity": "5000",
+      "uom": "NOS",
+      "unit_price": "9.50",
+      "amount": "47500.00",
+      "tax_rate": "18"
+    }
+  ],
+  "subtotal": "47500.00",
+  "tax_lines": [
+    {
+      "type": "IGST",
+      "rate": "18",
+      "amount": "8550.00"
+    }
+  ],
+  "tax_total": "8550.00",
+  "other_charges": "0.00",
+  "total": "56050.00",
+  "prices_tax_inclusive": false,
+  "field_confidence": {
+    "vendor_name": 0.99,
+    "vendor_gstin": 0.99,
+    "invoice_number": 0.99,
+    "invoice_date": 0.99,
+    "due_date": 0.99,
+    "po_number": 0.99,
+    "subtotal": 0.99,
+    "tax_total": 0.99,
+    "total": 0.99,
+    "line_items": 0.99,
+    "vendor_bank": 0.99
+  },
+  "notes": "Delivered against GRN dated 15-Nov-2026"
+}

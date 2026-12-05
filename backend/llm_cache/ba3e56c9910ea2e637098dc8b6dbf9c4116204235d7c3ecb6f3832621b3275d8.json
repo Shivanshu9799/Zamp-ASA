@@ -1,0 +1,78 @@
+{
+  "sha256": "ba3e56c9910ea2e637098dc8b6dbf9c4116204235d7c3ecb6f3832621b3275d8",
+  "source": "llm",
+  "model": "gemini-3.5-flash-lite",
+  "file": "09_mathserror_lotus_047.pdf",
+  "created_at": "2026-12-05T00:46:22.069167Z",
+  "extraction": {
+    "vendor_name": "LOTUS FACILITY SERVICES",
+    "vendor_gstin": "27AABFL5566G1Z2",
+    "vendor_address": "202, Orchid Plaza, Thane West, Thane - 400601, Maharashtra",
+    "vendor_bank": {
+      "bank_name": "Axis Bank",
+      "account_number": "917010055667788",
+      "ifsc": "UTIB0000789"
+    },
+    "bill_to_name": "Meridian Foods Pvt. Ltd.",
+    "invoice_number": "LFS-2611-047",
+    "invoice_date": "2026-11-30",
+    "due_date": "2026-12-30",
+    "payment_terms": "Net 30 days",
+    "po_number": "PO-2026-1103",
+    "po_reference_text": null,
+    "currency": "INR",
+    "line_items": [
+      {
+        "description": "Housekeeping & facility services \u2013 Nov 2026\nService period 01-Nov-2026 to 30-Nov-2026",
+        "sku": null,
+        "hsn": "9987",
+        "quantity": "1",
+        "uom": "MONTH",
+        "unit_price": "42,000.00",
+        "amount": "42,000.00",
+        "tax_rate": "18"
+      }
+    ],
+    "subtotal": "42,000.00",
+    "tax_lines": [
+      {
+        "type": "CGST",
+        "rate": "9",
+        "amount": "3,780.00"
+      },
+      {
+        "type": "SGST",
+        "rate": "9",
+        "amount": "3,780.00"
+      }
+    ],
+    "tax_total": "7,560.00",
+    "other_charges": null,
+    "total": "49,780.00",
+    "prices_tax_inclusive": false,
+    "field_confidence": {
+      "vendor_name": 1.0,
+      "vendor_gstin": 1.0,
+      "vendor_address": 1.0,
+      "vendor_bank": 1.0,
+      "bill_to_name": 1.0,
+      "invoice_number": 1.0,
+      "invoice_date": 1.0,
+      "due_date": 1.0,
+      "payment_terms": 1.0,
+      "po_number": 1.0,
+      "po_reference_text": 1.0,
+      "currency": 1.0,
+      "line_items": 1.0,
+      "subtotal": 1.0,
+      "tax_lines": 1.0,
+      "tax_total": 1.0,
+      "other_charges": 1.0,
+      "total": 1.0,
+      "prices_tax_inclusive": 1.0,
+      "field_confidence": 1.0,
+      "notes": 1.0
+    },
+    "notes": null
+  }
+}
